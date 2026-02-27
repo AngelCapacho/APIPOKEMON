@@ -1,0 +1,11 @@
+<h1>Pokémon</h1>
+
+<ul>
+  <li *ngFor="let personaje of personajes">
+    <img [src]="personaje.image" width="80" />
+    <br />
+    {{ personaje.name }}
+  </li>
+</ul>
+
+<router-outlet />
